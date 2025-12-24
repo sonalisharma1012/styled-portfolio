@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== Day 2: Colors & Typography ===== */
+:root {
+  --primary: #4f46e5;
+  --secondary: #22c55e;
+  --dark: #1f2933;
+  --light: #ffffff;
+}
+
+/* ===== Day 3: Layout (Flexbox & Grid) ===== */
+.header {
+  background: var(--primary);
+  color: var(--light);
+  text-align: center;
+  padding: 4rem 1rem;
+}
+
+.projects {
+  padding: 3rem 1rem;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* ===== Cards ===== */
+.card {
+  background: var(--light);
+  padding: 1.5rem;
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ===== Day 4: Hover Effects ===== */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  background: var(--secondary);
+  color: var(--light);
+  padding: 0.75rem 1.5rem;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #16a34a;
+}
+
+/* ===== Footer ===== */
+.footer {
+  background: var(--dark);
+  color: var(--light);
+  text-align: center;
+  padding: 1rem;
+}
+
+/* ===== Day 5: Responsive Design ===== */
+@media (max-width: 768px) {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 2rem;
+  }
+}
